@@ -9,3 +9,4 @@ markdown: kramdown
 permalink: /:categories/:year/:month/:day/:title:output_ext
 timezone: Asia/Shanghai
 url: "https://blog.tokii.moe"
+baseurl: ""
