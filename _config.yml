@@ -10,3 +10,17 @@ permalink: /:categories/:year/:month/:day/:title:output_ext
 timezone: Asia/Shanghai
 url: "https://blog.tokii.moe"
 baseurl: ""
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-archives
+
+jekyll-archives:
+  enabled:
+    - categories
+  layouts:
+    category: category
+  permalinks:
+    category: /categories/:name/
+
